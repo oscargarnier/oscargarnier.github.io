@@ -11,35 +11,35 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
 
-Work experience
+* Bachelors in Computer Science at ENS Paris (2019/2022)
+* Multidiciplinary year -- physics (2022/2023)
+* Intership year -- (2024/2025) 
+* Masters in AI Research: IASD with Dauphine/ENS (2024/2026)
+
+Research experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Spring 2026: LLM Jailbreaking
+  * Exploring current LLM jailbreaking attacks and defenses
+  * Developping generalisation of randomized smoothing to the sequential framework
+  * Supervisors: Rafael Pinot, Benjamin Negrevergne, Alexandre Verine
+  * LPSM/LAMSADE/ENS
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* Spring 2025: Model compression
+  * Compression small vision models for light embedded hardware
+  * Supervisor: Matthieu Boussard
+  * CraftAI
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* Summer 2015: Transformer interpretability
+  * Interpretability on small transformer models
+  * Supervisor: Matthieu Boussard
+  * CraftAI
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Experience with remote computing
+* Experience with setting up and infering on open source LLM models
+* Experience with LLM jailbreaking
 
 Publications
 ======
@@ -47,18 +47,9 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
+ 
 Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+* Scout cheftain
+* Classes given at Institut Louis Germain
+* BAFA degree
